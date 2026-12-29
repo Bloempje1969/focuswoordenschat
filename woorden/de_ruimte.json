@@ -1,0 +1,80 @@
+{
+  "versie": 1,
+  "items": [
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De zuidpool.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De zuidpool.webm",
+      "naam": "De zuidpool"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De noordpool.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De noordpool.webm",
+      "naam": "De noordpool"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/Lanceren.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/Lanceren.webm",
+      "naam": "Lanceren"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De raket.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De raket.webm",
+      "naam": "De raket"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De zee.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De zee.webm",
+      "naam": "De zee"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/Het land.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/Het land.webm",
+      "naam": "Het land"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/Het zonnestelsel.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/Het zonnestelsel.webm",
+      "naam": "Het zonnestelsel"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De astronaut.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De astronaut.webm",
+      "naam": "De astronaut"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De satelliet.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De satelliet.webm",
+      "naam": "De satelliet"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De sterren.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De sterren.webm",
+      "naam": "De sterren"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De planeten.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/de planeten.webm",
+      "naam": "De planeten"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De maan.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/de maan.webm",
+      "naam": "De maan"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De zon.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De zon.webm",
+      "naam": "De zon"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De aarde.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/de aarde.webm",
+      "naam": "De aarde"
+    },
+    {
+      "afbeelding": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De wereldbol.png",
+      "audio": "https://raw.githubusercontent.com/Bloempje1969/focuswoordenschat/main/woorden/De wereldbol.webm",
+      "naam": "De wereldbol"
+    }
+  ]
+}
